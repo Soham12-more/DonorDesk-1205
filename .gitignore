@@ -1,0 +1,11 @@
+# Compiled output
+out/
+*.class
+
+# Runtime data (created on first run / by the app)
+data/*.db
+reports/*.txt
+reports/*.csv
+
+# Scratch
+sources.txt
